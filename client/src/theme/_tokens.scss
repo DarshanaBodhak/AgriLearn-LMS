@@ -1,0 +1,11 @@
+:root{
+  --kp-primary:#2E7D32;  
+  --kp-accent:#C5A100;   
+  --kp-dark:#1A1D1F;
+  --kp-muted:#6B7280;
+  --kp-bg:#F7F8FA;
+}
+.bg-hero { background: linear-gradient(90deg, rgba(46,125,50,.9), rgba(197,161,0,.85)), url('/hero-farm.jpg') center/cover no-repeat; }
+.btn-primary { background: var(--kp-primary); border-color: var(--kp-primary); }
+.text-accent { color: var(--kp-accent); }
+.card-shadow { border:0; box-shadow: 0 8px 24px rgba(0,0,0,.08); }

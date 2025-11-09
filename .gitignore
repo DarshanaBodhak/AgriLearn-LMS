@@ -1,0 +1,34 @@
+# --- root & shared ---
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env & secrets
+.env
+.env.*
+!.env.example
+client/.env
+client/.env.*
+!client/.env.example
+server/.env
+server/.env.*
+!server/.env.example
+
+# editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# coverage/artifacts
+coverage/
+*.coverage
+
+# lock files (optional: keep one if you want reproducible builds)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
